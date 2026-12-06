@@ -3,6 +3,8 @@
 Dashboard demo untuk proyek portofolio "AI sales workflow" (PT Laut Timur Pangan, **fiktif**).
 Semua data adalah **data demo buatan**, bukan hasil pilot nyata.
 
+**Live demo:** https://pilot-ai-sales-dashboard.vercel.app
+
 ## Menjalankan di komputer
 
 Tidak perlu install apa pun. Buka `index.html` di browser (klik dua kali).
